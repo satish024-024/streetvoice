@@ -150,13 +150,66 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| *(populated during roadmap creation)* | | |
+| APP-01 | Phase 1 - Application Foundation | Pending |
+| APP-02 | Phase 1 - Application Foundation | Pending |
+| APP-03 | Phase 1 - Application Foundation | Pending |
+| APP-04 | Phase 1 - Application Foundation | Pending |
+| APP-05 | Phase 1 - Application Foundation | Pending |
+| SCRIPT-01 | Phase 2 - Script Input System | Pending |
+| SCRIPT-02 | Phase 2 - Script Input System | Pending |
+| SCRIPT-03 | Phase 2 - Script Input System | Pending |
+| SCRIPT-04 | Phase 2 - Script Input System | Pending |
+| TTS-01 | Phase 3 - TTS Integration | Pending |
+| TTS-02 | Phase 3 - TTS Integration | Pending |
+| TTS-03 | Phase 3 - TTS Integration | Pending |
+| TTS-04 | Phase 3 - TTS Integration | Pending |
+| TTS-05 | Phase 3 - TTS Integration | Pending |
+| TTS-06 | Phase 3 - TTS Integration | Pending |
+| TTS-07 | Phase 3 - TTS Integration | Pending |
+| TTS-08 | Phase 3 - TTS Integration | Pending |
+| TTS-09 | Phase 3 - TTS Integration | Pending |
+| MIX-01 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-02 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-03 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-04 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-05 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-06 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-07 | Phase 4 - Audio Mixing Engine | Pending |
+| MIX-08 | Phase 4 - Audio Mixing Engine | Pending |
+| LOOP-01 | Phase 4 - Audio Mixing Engine | Pending |
+| LOOP-02 | Phase 4 - Audio Mixing Engine | Pending |
+| LOOP-03 | Phase 4 - Audio Mixing Engine | Pending |
+| LOOP-04 | Phase 4 - Audio Mixing Engine | Pending |
+| PREV-01 | Phase 5 - Preview System | Pending |
+| PREV-02 | Phase 5 - Preview System | Pending |
+| PREV-03 | Phase 5 - Preview System | Pending |
+| PREV-04 | Phase 5 - Preview System | Pending |
+| PREV-05 | Phase 5 - Preview System | Pending |
+| EXPORT-01 | Phase 6 - Export & Storage | Pending |
+| EXPORT-02 | Phase 6 - Export & Storage | Pending |
+| EXPORT-03 | Phase 6 - Export & Storage | Pending |
+| EXPORT-04 | Phase 6 - Export & Storage | Pending |
+| STORE-01 | Phase 6 - Export & Storage | Pending |
+| STORE-02 | Phase 6 - Export & Storage | Pending |
+| STORE-03 | Phase 6 - Export & Storage | Pending |
+| STORE-04 | Phase 6 - Export & Storage | Pending |
+| STORE-05 | Phase 6 - Export & Storage | Pending |
+| USB-01 | Phase 7 - USB Transfer | Pending |
+| USB-02 | Phase 7 - USB Transfer | Pending |
+| USB-03 | Phase 7 - USB Transfer | Pending |
+| USB-04 | Phase 7 - USB Transfer | Pending |
+| USB-05 | Phase 7 - USB Transfer | Pending |
+| PERF-01 | Phase 8 - Performance Optimization | Pending |
+| PERF-02 | Phase 8 - Performance Optimization | Pending |
+| PERF-03 | Phase 8 - Performance Optimization | Pending |
+| PERF-04 | Phase 8 - Performance Optimization | Pending |
+| PERF-05 | Phase 8 - Performance Optimization | Pending |
 
 **Coverage:**
 - v1 requirements: 45 total
-- Mapped to phases: (pending roadmap)
-- Unmapped: (pending roadmap)
+- Mapped to phases: 45/45 (100%)
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-01-20*
-*Last updated: 2026-01-20 after initial definition*
+*Last updated: 2026-01-20 after roadmap creation*
